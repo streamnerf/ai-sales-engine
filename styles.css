@@ -588,6 +588,30 @@ details p { color: rgba(17,17,17,.65); margin: .5rem 0 .25rem; max-width: 40rem;
 @media (hover: hover) { .buybox .btn:hover { background: var(--accent-from); border-color: var(--accent-from); color: #fff; } }
 .buybox .btn.soon { background: transparent; color: rgba(255,255,255,.6); border-color: rgba(255,255,255,.3); }
 .buybox :focus-visible { outline-color: var(--accent-from); }
+.buy-now, .buy-again { display: none; }
+.buy-again { margin: 1.5rem 0 0; padding: 1.25rem 1.4rem; border-radius: var(--radius-card); background: var(--ink); color: #fff; }
+.buy-again-price { font-size: 1.75rem; margin: 0 0 .75rem; letter-spacing: -.03em; }
+.buy-again .btn { width: 100%; background: #fff; color: var(--ink); border-color: #fff; min-height: 3rem; }
+.worked-ex { margin: 0; padding: 1.25rem 1.4rem; border-radius: var(--radius-card-sm); background: var(--surface); }
+.worked-ex h3 { font-size: 1.25rem; margin: 0 0 1rem; }
+.worked-ex .eyebrow { margin: 1rem 0 .35rem; }
+.worked-ex .eyebrow:first-of-type { margin-top: 0; }
+.worked-ex pre { white-space: pre-wrap; font: .875rem/1.6 ui-monospace, "JetBrains Mono", Menlo, monospace; color: #3a3835; margin: 0; }
+.worked-result { margin: .25rem 0 0; max-width: 62ch; color: rgba(17,17,17,.8); }
+.starters { padding: 1.15rem 0 0; border-bottom: 1px solid var(--line); background: var(--surface); }
+.starters-in { padding-block: 1rem 1.15rem; }
+.starters-line { margin: 0 0 .9rem; font-size: 1.0625rem; max-width: 46rem; color: rgba(17,17,17,.8); }
+.starter-cards { display: grid; grid-template-columns: 1fr; gap: .75rem; }
+@media (min-width: 700px) { .starter-cards { grid-template-columns: 1fr 1fr; } }
+.starter { display: grid; gap: .35rem; border-radius: var(--radius-card-sm); background: #fff; border: 1px solid var(--line); padding: 1rem 1.15rem; min-height: 2.75rem; transition: border-color .3s, transform .4s var(--spring); }
+.starter strong { font-size: 1.125rem; letter-spacing: -.02em; line-height: 1.25; }
+.starter-price { font-variant-numeric: tabular-nums; }
+.starter-price .price { font-weight: 600; }
+.starter-price .was { color: rgba(17,17,17,.5); margin-left: .35rem; }
+.starter-pitch { color: rgba(17,17,17,.6); font-size: .9375rem; }
+@media (hover: hover) { .starter:hover { border-color: var(--ink); transform: translateY(-2px); } }
+.page-hero .fd-list { margin: 1.25rem 0 1rem; }
+.fp-next { margin: 0 0 1.25rem; max-width: 42rem; color: rgba(17,17,17,.7); font-size: .9375rem; }
 .cnote { font-size: .8125rem; color: var(--accent-from); margin: .9rem 0 0; }
 .cnote b { font-weight: 600; letter-spacing: .06em; }
 .fine { color: rgba(17,17,17,.6); font-size: .875rem; margin-top: 1rem; }
@@ -718,8 +742,13 @@ dialog::backdrop { background: rgba(17,17,17,.3); backdrop-filter: blur(16px); -
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
   .faq, .steps, .product, .minis { grid-template-columns: 1fr; }
-  .product { grid-template-areas: "intro" "buy" "body"; padding-top: 2rem; column-gap: 0; }
-  .buybox { position: static; margin: 1rem 0; }
+  .product { grid-template-areas: "intro" "body"; padding-top: 2rem; column-gap: 0; }
+  .buybox-main { display: none; }
+  .buy-now { display: block; position: static; margin: 1rem 0 0; padding: 1.15rem 1.25rem; }
+  .buy-now .bprice { font-size: 2.25rem; margin: .35rem 0 .4rem; }
+  .buy-now .fine { margin-bottom: .85rem; }
+  .buy-again { display: block; }
+  .pcover { margin-top: 1.25rem; }
   .faq { gap: 1.5rem; }
   .related a.r, .member-list a { flex-direction: column; gap: .15rem; }
   .member-list span, .related a.r span { white-space: normal; }
