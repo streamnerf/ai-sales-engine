@@ -247,11 +247,13 @@ Before you finish, check that a stranger would know what I sell by the second se
       buy.href = item.u;
       buy.textContent = "Buy · $" + item.p;
       buy.setAttribute("data-buy", slug);
+      buy.setAttribute("data-goatcounter-click", "buy/" + slug);
       buy.hidden = false;
       soon.hidden = true;
     } else {
       buy.hidden = true;
       buy.removeAttribute("href");
+      buy.removeAttribute("data-goatcounter-click");
       soon.hidden = false;
     }
     opener = trigger || null;

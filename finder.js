@@ -195,7 +195,7 @@
       : '<span class="nf-tile">' + MARK + "</span>";
     var price = guide ? "Free" : "$" + it.$ + (it.w ? ' <s><span class="sr">was </span>$' + it.w + "</s>" : "");
     var buy = it.b
-      ? '<a class="nf-buy" href="' + esc(it.b) + '" data-buy="' + esc(it.s) + '" aria-label="' + esc("Buy " + it.t + " on Gumroad, $" + it.$) + '">Buy</a>'
+      ? '<a class="nf-buy" href="' + esc(it.b) + '" data-buy="' + esc(it.s) + '" data-goatcounter-click="buy/' + esc(it.s) + '" aria-label="' + esc("Buy " + it.t + " on Gumroad, $" + it.$) + '">Buy</a>'
       : (guide ? "" : '<span class="nf-buy soon">Coming soon</span>');
     return '<li class="nf-item" style="--i:' + i + '"><article class="nf-card nf-' + esc(it.k) + '">' +
       '<div class="nf-img" aria-hidden="true">' + cover + "</div>" +

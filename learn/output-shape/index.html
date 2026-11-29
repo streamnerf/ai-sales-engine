@@ -198,11 +198,13 @@ Write,25</code></pre><p>The two durations total 35 minutes. The file content ill
       buy.href = item.u;
       buy.textContent = "Buy · $" + item.p;
       buy.setAttribute("data-buy", slug);
+      buy.setAttribute("data-goatcounter-click", "buy/" + slug);
       buy.hidden = false;
       soon.hidden = true;
     } else {
       buy.hidden = true;
       buy.removeAttribute("href");
+      buy.removeAttribute("data-goatcounter-click");
       soon.hidden = false;
     }
     opener = trigger || null;
