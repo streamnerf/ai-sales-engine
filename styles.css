@@ -933,3 +933,39 @@ article.guide .lesson-checklist { list-style: none; padding: 0; }
 .go-further .mini { overflow-wrap: anywhere; }
 .go-further-browse { margin-top: 1.25rem; font-size: .875rem; }
 .go-further-browse a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Preview-only: week 1 sales-copy benefit bullets and CTA line on three product pages */
+.benefits { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: .75rem; max-width: 62ch; }
+.benefits li { padding: .9rem 1.1rem; border-radius: var(--radius-card-sm); background: var(--surface); font-size: .9688rem; line-height: 1.55; color: rgba(17,17,17,.75); }
+.benefits li b { display: block; color: var(--ink); font-weight: 600; margin-bottom: .15rem; }
+.cta-line { margin: 2rem 0 1rem; padding: 1.1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius-card-sm); max-width: 62ch; font-size: 1rem; line-height: 1.55; color: rgba(17,17,17,.8); }
+.cta-line b { color: var(--ink); }
+
+/* WNS 2026-12-09 preview: featured lead, /free lead + subscribe, example output */
+.starter-cards { align-items: stretch; }
+@media (min-width: 700px) { .starter-cards { grid-template-columns: 1.6fr 1fr; } }
+.starter.lead { background: var(--ink); color: #fff; border-color: var(--ink); gap: .5rem; padding: 1.4rem 1.5rem; }
+.starter.lead .kicker { color: rgba(255,255,255,.7); }
+.starter.lead .kicker::before { background: rgba(255,255,255,.6); }
+.starter.lead strong { font-size: 1.5rem; }
+.starter-outcome { font-size: 1.0625rem; line-height: 1.45; color: rgba(255,255,255,.92); }
+.starter.lead .starter-pitch { color: rgba(255,255,255,.65); }
+.starter.lead .starter-price .was { color: rgba(255,255,255,.55); }
+.starter-go { margin-top: .35rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.fp-lead { display: grid; gap: 1rem; align-items: center; margin: 1.5rem 0; padding: 1.25rem 1.4rem; border-radius: var(--radius-card-sm); background: var(--surface); border: 1px solid var(--line); }
+@media (min-width: 760px) { .fp-lead { grid-template-columns: 1fr auto; gap: 2rem; } }
+.fp-lead h2 { font-size: 1.375rem; margin: .1rem 0 .5rem; }
+.fp-lead p { margin: 0; max-width: 56ch; }
+.fp-lead-buy { display: grid; gap: .6rem; justify-items: start; }
+.fp-lead-price { font-variant-numeric: tabular-nums; font-weight: 600; }
+.fp-subscribe { display: grid; gap: 1rem; align-items: center; margin: 1.5rem 0 2rem; padding: 1.1rem 1.4rem; border-radius: var(--radius-card-sm); border: 1px dashed rgba(17,17,17,.3); }
+@media (min-width: 760px) { .fp-subscribe { grid-template-columns: 1fr auto; gap: 2rem; } }
+.fp-subscribe h2 { font-size: 1.125rem; margin: 0 0 .35rem; }
+.fp-subscribe p { margin: 0; max-width: 56ch; font-size: .9375rem; color: rgba(17,17,17,.7); }
+.example .ex-grid { display: grid; gap: 1rem; }
+@media (min-width: 760px) { .example .ex-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; } }
+.example .eyebrow { margin-top: 0; }
+.example pre { white-space: pre-wrap; margin: 0; }
+.ex-out { white-space: pre-wrap; padding: 1rem 1.1rem; border-radius: var(--radius-card-sm); background: #fff; border: 1px solid var(--line); font-size: .9375rem; line-height: 1.55; }
+.starter.lead .starter-price, .starter.lead .starter-price .price { color: #fff; }
+.starter.lead .starter-price { font-size: 1.125rem; }
