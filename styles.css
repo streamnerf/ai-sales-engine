@@ -1271,3 +1271,24 @@ article.guide .lesson-checklist { list-style: none; padding: 0; }
 /* Tools QA 2026-12-19: muted text contrast */
 .tool-wrap .meta s.was, .tool-index s.was { color: #666665; }
 .tool-privacy .i { width: 1.05em; height: 1.05em; flex: none; }
+
+/* New Year spotlight on the home page (push v53, 2026-12-28) */
+.ny-spot { background: var(--surface); border-bottom: 1px solid var(--line); }
+.ny-spot-in { padding-block: 1.4rem 1.5rem; }
+.ny-title { margin: 0 0 .35rem; font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.2; }
+.ny-lead { margin: 0 0 1rem; max-width: 46rem; font-size: 1.0625rem; color: rgba(17,17,17,.8); }
+.ny-cards { display: grid; grid-template-columns: 1fr; gap: .75rem; align-items: stretch; }
+@media (min-width: 700px) { .ny-cards { grid-template-columns: 1fr 1fr; } }
+.ny-card { display: grid; grid-template-columns: 72px 1fr; gap: 1rem; align-items: start; border-radius: var(--radius-card-sm); background: #fff; border: 1px solid var(--line); padding: 1rem 1.15rem; min-height: 2.75rem; transition: border-color .3s, transform .4s var(--spring); }
+@media (min-width: 700px) { .ny-card { grid-template-columns: 96px 1fr; } }
+.ny-cover img { display: block; width: 100%; height: auto; border-radius: .6rem; border: 1px solid var(--line); }
+.ny-body { display: grid; gap: .35rem; }
+.ny-body strong { font-size: 1.125rem; letter-spacing: -.02em; line-height: 1.25; }
+.ny-meta { font-variant-numeric: tabular-nums; font-size: .9375rem; color: rgba(17,17,17,.7); }
+.ny-meta .price { font-weight: 600; color: var(--ink); }
+.ny-meta .was { color: rgba(17,17,17,.5); margin-left: .35rem; }
+.ny-copy { color: rgba(17,17,17,.7); font-size: .9375rem; }
+@media (hover: hover) { .ny-card:hover { border-color: var(--ink); transform: translateY(-2px); } }
+.ny-note { margin: .9rem 0 0; font-size: .8125rem; color: var(--accent-to); }
+.ny-note b { font-weight: 600; letter-spacing: .06em; }
+.checkout-note { line-height: 1.5; }
