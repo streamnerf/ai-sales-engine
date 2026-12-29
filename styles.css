@@ -1292,3 +1292,12 @@ article.guide .lesson-checklist { list-style: none; padding: 0; }
 .ny-note { margin: .9rem 0 0; font-size: .8125rem; color: var(--accent-to); }
 .ny-note b { font-weight: 600; letter-spacing: .06em; }
 .checkout-note { line-height: 1.5; }
+/* New Year spotlight inside the /free/ page */
+.page-hero .ny-spot { margin: 1.5rem 0; border: 1px solid var(--line); border-radius: var(--radius-card); color: var(--ink); }
+.page-hero .ny-spot .ny-spot-in { padding: 1.25rem; }
+.page-hero .ny-spot p.ny-lead { max-width: 46rem; margin: 0 0 1rem; font-size: 1.0625rem; color: rgba(17,17,17,.8); }
+.page-hero .ny-spot p.ny-note { margin: .9rem 0 0; font-size: .8125rem; color: var(--accent-to); }
+@media (max-width: 480px) {
+  .page-hero .ny-spot .ny-spot-in { padding: .85rem; }
+  .page-hero .ny-spot .ny-card { grid-template-columns: 60px minmax(0, 1fr); gap: .75rem; padding: .85rem; }
+}
