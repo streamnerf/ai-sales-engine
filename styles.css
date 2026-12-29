@@ -1301,3 +1301,19 @@ article.guide .lesson-checklist { list-style: none; padding: 0; }
   .page-hero .ny-spot .ny-spot-in { padding: .85rem; }
   .page-hero .ny-spot .ny-card { grid-template-columns: 60px minmax(0, 1fr); gap: .75rem; padding: .85rem; }
 }
+
+/* Quick links at the top of /free/ */
+.fp-quick { width: fit-content; max-width: 100%; margin-top: .75rem; padding: .375rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card-sm); color: var(--ink); }
+.fp-quick ul { display: flex; flex-wrap: wrap; gap: .375rem; margin: 0; padding: 0; }
+.fp-quick li { display: flex; flex: 0 0 auto; }
+.fp-quick a { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; padding: .4rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-control); background: #fff; color: var(--ink); font-size: .875rem; font-weight: 500; line-height: 1.2; text-align: center; }
+.fp-quick a:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+@media (hover: hover) { .fp-quick a:hover { border-color: var(--ink); text-decoration: underline; text-underline-offset: 3px; } }
+.fp-quick + .page-hero { padding-top: 1.75rem; }
+@media (max-width: 639px) {
+  .fp-quick { width: auto; margin-top: .5rem; padding: .25rem; border-radius: var(--radius-control); }
+  .fp-quick ul { display: grid; grid-template-columns: 1.35fr 1fr; }
+  .fp-quick li:last-child { grid-column: 1 / -1; }
+  .fp-quick a { padding: .35rem .4rem; font-size: .8125rem; border-radius: .6rem; }
+  .fp-quick + .page-hero { padding-top: 1.25rem; }
+}
